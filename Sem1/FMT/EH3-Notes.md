@@ -26,11 +26,11 @@
 **Welche Herausforderungen ergeben sich für eine Führungskraft daraus?**
 
 1. Man muss für Ordnung und gegenseitigen Respekt sorgen
-2. Personen einbinden und inkludieren/integrieren in die Gruppe wenn notwendig
+2. Personen einbinden und inkludieren/integrieren in die Gruppe wenn notwendig 
 
 ---
 
-![](C:\Users\nbran\Documents\Technikum-Master\Sem1\FMT\img\Gruppen-Diagram.png)
+![](img\Gruppen-Diagram.png)
 
 ---
 
