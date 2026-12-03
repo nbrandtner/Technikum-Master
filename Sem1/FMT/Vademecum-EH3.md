@@ -1,0 +1,7 @@
+# Vademecum · Gesprächspartner:innen verstehen
+
+In unserer Gruppenarbeit ist mir das Beispiel mit dem Gymnasium hängen geblieben. Andere Schulformen wie die Hauptschule oder die NMS wurden dort schnell abgewertet. Wenn im eigenen Umfeld alle ähnlich über eine andere Gruppe reden, hinterfragt man das irgendwann kaum noch. Das Beispiel zeigt mir, wie leicht ich die Sicht meiner eigenen Gruppe übernehmen kann, obwohl ich die Menschen, über die geredet wird, vielleicht gar nicht kenne.
+
+Beim Thema Identität fand ich den Gedanken spannend, dass ich je nach Umfeld verschiedene Seiten von mir zeige. In der Arbeit, an der FH und daheim verhalte ich mich unterschiedlich. Bei anderen vergesse ich das aber leicht. Wenn jemand in einer Besprechung wenig sagt, kann ich das schnell als Desinteresse deuten. Vielleicht kennt die Person in der Runde noch niemanden oder braucht mehr Zeit zum Nachdenken. Bevor ich aus meinem ersten Eindruck Schlüsse ziehe, möchte ich öfter nachfragen.
+
+Für die Zusammenarbeit nehme ich den Unterschied zwischen Integration und Inklusion mit. Wer schon länger dabei ist, weiß meist, wo Entscheidungen fallen und wie man sich einbringen kann. Neue müssen sich diese Infos oft erst zusammensuchen. Bei meinem nächsten Gruppenprojekt möchte ich wichtige Absprachen im gemeinsamen Chat festhalten und auch die nach ihrer Meinung fragen, die bisher wenig gesagt haben. Wenn unsere Abläufe es jemandem schwer machen, sich einzubringen, können wir sie gemeinsam anpassen.
